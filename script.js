@@ -1,0 +1,12 @@
+let theString="college"
+console.log(theString)
+console.log(theString.toLocaleLowerCase())
+console.log(theString.toUpperCase())
+console.log(theString.length)
+console.log(theString.charAt(0))
+console.log(theString.endsWith('e'))
+console.log(theString.replace('lege','ony'))
+console.log(theString.slice(1,3))
+console.log(theString.split(''))
+console.log(theString.repeat(3))
+console.log(theString.trim())

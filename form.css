@@ -1,0 +1,27 @@
+*{
+    background: rgb(170,161,77);
+    text-align: center;
+}
+
+h1{
+    background: lightpink;
+    color: blueviolet;
+}
+div{
+   
+    padding-top:30px ;
+
+}
+input{
+    width: 200px;
+    border-radius: 20px;
+     margin-top: 20px;
+
+}
+button{
+    background: darkgray;
+    width: 150px;
+    border-radius: 20px;
+    margin-top: 20px;
+
+}
