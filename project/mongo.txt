@@ -1,0 +1,8 @@
+mongod --version
+db->collections->document
+mongosh
+show dbs
+use dbshow collectionsdb.collection.find()
+db.coolection.insertOne({Key:value})
+db.collections.find()
+db.collection.updateOne()
